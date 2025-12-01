@@ -8,7 +8,11 @@ An interactive Power BI dashboard analyzing global space exploration trends, fin
 ## 📊 Project Overview
 This project transforms over 10,000 records of space mission data into actionable strategic insights. It evaluates the performance of major space agencies (NASA, SpaceX, ISRO, ESA) and identifies key trends in the "New Space" economy.
 
-**Live Dashboard**: [Link to your portfolio/live demo if applicable]
+**Live Dashboard**:
+
+https://github.com/user-attachments/assets/b0abcc2f-6a22-4189-a537-e634590c0d2c
+
+
 
 ## 🎯 Key Objectives
 1.  **Global Investment Analysis**: Tracking budget allocation by nation and agency.
@@ -28,7 +32,8 @@ This project transforms over 10,000 records of space mission data into actionabl
     *   Custom "Deep Space" JSON Theme
 
 ## 📈 Visuals & Insights
-*(Add your dashboard screenshots here)*
+
+![WhatsApp Image 2025-11-30 at 10 02 02 PM](https://github.com/user-attachments/assets/8eaa2d7b-c554-416a-9251-e32b5b7d9dab)
 
 ### 1. Global Investment Leaders
 The USA and China dominate global spending, but private entities like SpaceX are disrupting the market with cost-effective solutions.
